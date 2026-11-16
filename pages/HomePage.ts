@@ -5,7 +5,9 @@ export class HomePage{
 
     }
 
-    enterProductName(){
+    enterProductName(productName:string){
+
+        
 
 
     }
