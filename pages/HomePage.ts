@@ -7,6 +7,9 @@ export class HomePage{
 
     enterProductName(productName:string){
 
+        console.log(productName)
+        
+
         
 
 
